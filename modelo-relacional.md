@@ -1,4 +1,4 @@
-**09. Elementos del modelo relacional**
+**Elementos del modelo relacional**
 
 **Relaciones**: Las relaciones son tablas que contienen filas(registros individuales) y columnas(Atributos), la cual contiene información de los objetos representados en la base de datos.
 
@@ -15,7 +15,7 @@
 **Database**: es una coleccion de relaciones normalizadas. 
 
 
-10. Ejemplo Base de datos en modelo relacional
+**10. Ejemplo Base de datos en modelo relacional**
 
 Tenemos la siguiente relación:
 
@@ -37,18 +37,19 @@ Y su dominio estaría dado por:
 ![Image Alt](https://github.com/HappyFeed/wiki_project/blob/master/d.png)
 
 
-11. Restricciones de Integridad
+**Restricciones de Integridad**
 
 Primero debemos conocer los conceptos de:
 
- * Super key: Un atributo que identifica únicamente a una tupla en una relación.
+ * ** Super key**: Un atributo que identifica únicamente a una tupla en una relación.
 
- * Candidate key: Es una super key, pero que no identifica necesariamente una relación.
+ * **Candidate key**: Es una super key, pero que no identifica necesariamente una relación.
 
-Entity integrity: Aplica para las relaciones base (entidades) y dice que ningún atributo que sea llave primaria puede ser NULL.
+**Entity integrity**: Aplica para las relaciones base (entidades) y dice que ningún atributo que sea llave primaria puede ser NULL.
 
-Referential integrity: Una llave foránea necesariamente tiene que estar ligada a una llave candidata en su relacion de origen, de otra manera esta sera null.
+**Referential integrity**: Una llave foránea necesariamente tiene que estar ligada a una llave candidata en su relacion de origen, de otra manera esta sera null.
 
-General constraint: Son reglas que establecen los usuarios y administradores del database
+**General constraint**: Son reglas que establecen los usuarios y administradores del database
 
-15. Ejemplo de Transformación de modelo conceptual a relaciones o tablas
+
+**Ejemplo de Transformación de modelo conceptual a relaciones o tablas**
