@@ -35,5 +35,39 @@ Esta sentencia solo se puede usar si la tabla deseada no esta ligada como llave 
 
 con esta sentencia anexada nos aseguramos que esos registros ligados se eliminen también y no haya complicaciones
 
-13. SQL para definir estructuras de datos y sus restricciones
-14. Instrucciones INSERT
+Sentencia **SELECT**:
+Esta sentencia nos sera útil para cuando ya tengamos registros guardados en nuestra tabla y queramos buscarlos
+
+En SQL seria:
+
+**SELECT nombreColumna FROM nombreTabla**;
+
+o si se desean todos las columnas
+
+**SELECT * FROM nombreTabla**;
+
+Sentencia **ALTER**:
+Esta sentencia es muy útil pues nos vas ayudar en modificar tanto la tabla como para agregar como para eliminar columnas
+
+En SQL seria:
+**ALTER TABLE nombreTabla ADD nombreColumna tipoDatoColumna;**  
+
+para eliminar
+**ALTER TABLE nombreTabla DROP nombreColumna;** 
+
+Sentencia **DELETE**:
+Esta sentencia se usa para eliminar un registro de una tabla
+
+En SQL seria:
+DELETE FROM nombreTabla WHERE primaryKey;
+
+Sentencia **UPDATE**:
+Con esta vamos a poder actualizar algún registro dentro de la tabla
+
+En SQL seria:
+
+Dato especifico
+**UPDATE nombreTabla SET nombreColumna = dato WHERE primaryKey;**
+
+Toda la columna
+**UPDATE nombreTabla SET nombreColumna = dato;**
