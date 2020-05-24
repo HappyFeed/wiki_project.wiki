@@ -62,6 +62,6 @@ Por último debemos identificar las relaciones que hay entre entidades, para est
 
 Después de realizar estos pasos empezamos a crear nuestro modelo conceptual en nuestra herramienta o papel, en mi caso el modelo conceptual quedo de la siguiente manera: 
 </p>
-<img src="https://ibb.co/w6vRm3f" alt="Modelo Conceptual Distribuidora de Productos de Limpieza">
+<img src="https://i.ibb.co/WKT6JqL/modelo-Conceptual.jpg" alt="Modelo Conceptual Distribuidora de Productos de Limpieza">
 <br>
 <p>No pienses que te quedo mal tu modelo solo porque no es igual al mio, eso es erróneo ya que todos podemos ver un problema de manera diferente lo único que tienes que tener seguro es que el modelo que hayas creado sea un modelo que siga los estándares y que por supuesto te ayudo a solucionar el problema</p>
