@@ -16,7 +16,7 @@
 
 
 10. Ejemplo Base de datos en modelo relacional
-
+![Image Alt](https://github.com/HappyFeed/wiki_project/raw/master/relacion.png)
 
 
 11. Restricciones de Integridad
