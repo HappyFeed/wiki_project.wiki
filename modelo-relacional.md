@@ -1,4 +1,4 @@
-**Elementos del modelo relacional**
+**9.Elementos del modelo relacional**
 
 **Relaciones**: Las relaciones son tablas que contienen filas(registros individuales) y columnas(Atributos), la cual contiene información de los objetos representados en la base de datos.
 
@@ -37,7 +37,7 @@ Y su dominio estaría dado por:
 ![Image Alt](https://github.com/HappyFeed/wiki_project/blob/master/d.png)
 
 
-**Restricciones de Integridad**
+**11.Restricciones de Integridad**
 
 Primero debemos conocer los conceptos de:
 
