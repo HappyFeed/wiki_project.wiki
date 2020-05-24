@@ -10,10 +10,15 @@
 
 **Grado**: Es la cantidad de atributos que la relación contenga.
 
-**cardinalidad**: La cardinalidad de una relación es la cantidad de tuplas que contenga.
+**Cardinalidad**: La cardinalidad de una relación es la cantidad de tuplas que contenga.
 
 **Database**: es una coleccion de relaciones normalizadas. 
 
-10. Base de datos en modelo relacional
+
+10. Ejemplo Base de datos en modelo relacional
+
+
+
 11. Restricciones de Integridad
+
 15. Ejemplo de Transformación de modelo conceptual a relaciones o tablas
