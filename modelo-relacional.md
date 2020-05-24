@@ -23,7 +23,7 @@ Tenemos la siguiente relación:
 
 donde su representación en el modelo relacional seria:
 
-![Image Alt](https://github.com/HappyFeed/wiki_project/blob/master/tabl.png)
+
 
 Donde:
  * La relación seria "Hotel"
