@@ -1,4 +1,4 @@
-12. Sintaxis de SQL:
+**Sintaxis de SQL:**
 SQL es un lenguaje estándar que puede ser usado tanto para generar:
  * DDL(Data definition lenguage)  
  * DML(Data Manipulation lenguage)
@@ -6,7 +6,7 @@ SQL es un lenguaje estándar que puede ser usado tanto para generar:
 La sintaxis que compone SQL:
 
 
-Sentencia **CREATE**:
+1. Sentencia **CREATE**:
 Esta sentencia se podría decir que es el inicio de este lenguaje, con esta se dara paso a crear las tablas que componen nuestra base de datos.
 
 su forma en SQL seria
@@ -14,7 +14,7 @@ su forma en SQL seria
   * **CREATE TABLE nombreTabla(...);**
 
 
-Sentencia **INSERT**:
+2. Sentencia **INSERT**:
 Esta sentencia es muy importante pues una ves tengamos nuestra tabla creada por medio de esta sentencia vamos a poder agregar registros a nuestra tabla.
 
 su forma en SQL seria:
@@ -25,7 +25,7 @@ o si lo que se desea es ingresar un valor dejando algunos atributos que no son o
 INSERT INTO nombreTabla(Nombre de las columnas que va asignar un valor) VALUES(valores de cada atributo);
 
 
-Sentencia **DROP**:
+3. Sentencia **DROP**:
 Esta sentencia se usa para eliminar alguna tabla, tiene unas complicaciones de por medio, por ello hay que usarla con cuidado
 
 su sentencia en SQL seria:
@@ -39,7 +39,7 @@ Esta sentencia solo se puede usar si la tabla deseada no esta ligada como llave 
 con esta sentencia anexada nos aseguramos que esos registros ligados se eliminen también y no haya complicaciones
 
 
-Sentencia **SELECT**:
+4. Sentencia **SELECT**:
 Esta sentencia nos sera útil para cuando ya tengamos registros guardados en nuestra tabla y queramos buscarlos
 
 En SQL seria:
@@ -51,7 +51,7 @@ o si se desean todos las columnas
   * **SELECT * FROM nombreTabla**;
 
 
-Sentencia **ALTER**:
+5. Sentencia **ALTER**:
 Esta sentencia es muy útil pues nos vas ayudar en modificar tanto la tabla como para agregar como para eliminar columnas
 
 En SQL seria:
@@ -61,14 +61,14 @@ para eliminar
   * **ALTER TABLE nombreTabla DROP nombreColumna;** 
 
 
-Sentencia **DELETE**:
+6. Sentencia **DELETE**:
 Esta sentencia se usa para eliminar un registro de una tabla
 
 En SQL seria:
 DELETE FROM nombreTabla WHERE primaryKey;
 
 
-Sentencia **UPDATE**:
+7. Sentencia **UPDATE**:
 Con esta vamos a poder actualizar algún registro dentro de la tabla
 
 En SQL seria:
