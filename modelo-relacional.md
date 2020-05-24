@@ -25,6 +25,16 @@ donde su representación en el modelo relacional seria:
 
 ![Image Alt](https://github.com/HappyFeed/wiki_project/blob/master/tabl.png)
 
+Donde:
+ * La relación seria "Hotel"
+ * Los atributos { hotelNO, hotelName, city}
+ * Las tuplas serian las 5 filas
+ * Su grado seria de 3 
+ * SU cardinalidad seria de 5
+
+Y su dominio estaría dado por:
+
+![Image Alt](https://github.com/HappyFeed/wiki_project/blob/master/d.png)
 
 11. Restricciones de Integridad
 
