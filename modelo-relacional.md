@@ -52,4 +52,4 @@ Primero debemos conocer los conceptos de:
 **General constraint**: Son reglas que establecen los usuarios y administradores del database
 
 
-**Ejemplo de Transformación de modelo conceptual a relaciones o tablas**
+
