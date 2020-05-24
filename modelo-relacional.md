@@ -16,7 +16,14 @@
 
 
 10. Ejemplo Base de datos en modelo relacional
+
+Tenemos la siguiente relación:
+
 ![Image Alt](https://github.com/HappyFeed/wiki_project/raw/master/relacion.png)
+
+donde su representación en el modelo relacional seria:
+
+![Image Alt](https://github.com/HappyFeed/wiki_project/blob/master/tabl.png)
 
 
 11. Restricciones de Integridad
