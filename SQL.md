@@ -78,3 +78,23 @@ Dato especifico
 
 Toda la columna
    * **UPDATE nombreTabla SET nombreColumna = dato;**
+
+
+8. **Definir Atributos**
+Dentro de la sentencia CREATE o ALTER se van a requerir que se agreguen el tipo de dato que van a almacenar por ellos debemos saber asignar
+
+En SQL seria:
+nombreAtributo TIPOATRIBUTO( especificación de cada atributo) NOT NULL
+
+y si se desea que ese atributo siempre sea llenado se debe poner NOT NULL al final, o si se desea ser único el dato se debe por UNIQUE
+
+9. **llaves primarias y foráneas**
+Se debe señalar que llave es la primaria y en caso de que tenga llaves foráneas también referenciarlas 
+
+en SQL seria:
+nombreAtributo TIPOATRIBUTO( especificación de cada atributo) PRIMARY KEY;
+
+y llave foranea 
+FOREIGN Key(nombreLlaveForanea) REFERENCES nombreTabla
+
+ 
